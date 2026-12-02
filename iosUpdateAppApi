@@ -1,8 +1,8 @@
 {
 "version": 141,
 "requiredUpdate":false,
-"url":"https://api-staging.aihubtranslator.com/api/v1",
-"urlAll":"https://api-staging.aihubtranslator.com/api/v1",
+"url":"https://api.aihubtranslator.com/api/v1",
+"urlAll":"https://api.aihubtranslator.com/api/v1",
 "urlOCR":"https://ocrv2.aihubtranslator.com/api/v1",
 "id":"sABDKL8qhZ6r-K2Swh6Yp9aF7Y8Y9ZeEfPZXGJbNA",
 "modal":"gemini-2.5-flash-lite",
