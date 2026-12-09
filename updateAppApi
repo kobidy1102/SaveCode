@@ -78,6 +78,13 @@
 "remoteGeminiDefault":"Gemini AI Translate",
 "remoteGeminiBackup":"Gemini AI Translate Direct",
 "remoteChatGPTDefault":"ChatGPT Translate Direct",
-"remoteChatGPTBackup":"Gemini AI Translate Direct"
+"remoteChatGPTBackup":"Gemini AI Translate Direct",
+"translationEngines": [
+    { "id": "default", "provider": "default", "name": "AI Translate", "requiresVip": false, "icon": "local:ai_standard" },
+    { "id": "deep", "provider": "deep", "name": "Deep Translate", "requiresVip": false, "icon": "local:ai_deep" },
+    { "id": "classic", "provider": "microsoft", "name": "Classic Translate", "requiresVip": false, "icon": "local:ai_classic" },
+    { "id": "gemini", "provider": "geminiai", "name": "Gemini AI", "requiresVip": true, "icon": "local:gemini" },
+    { "id": "chatgpt", "provider": "chatgptpro", "name": "ChatGPT", "requiresVip": true, "icon": "local:chatgpt" }
+  ]
 }
 ]
