@@ -84,8 +84,8 @@
     { "id": "deep", "provider": "deep", "name": "Deep Translate", "requiresVip": false, "descriptionId": "sub_deep" },
     { "id": "lite", "provider": "lite", "name": "Lite Translate", "requiresVip": false, "descriptionId": "sub_engine_lite" },
     { "id": "classic", "provider": "microsoft", "name": "Classic Translate", "requiresVip": false, "descriptionId": "sub_reliable" },
-    { "id": "gemini", "provider": "geminiai", "name": "Gemini AI", "requiresVip": true, "descriptionId": "sub_gemini" },
-    { "id": "chatgpt", "provider": "chatgptpro", "name": "ChatGPT", "requiresVip": true, "descriptionId": "sub_chatgpt" }
+    { "id": "gemini", "provider": "geminiai", "name": "Gemini Translate", "requiresVip": true, "descriptionId": "sub_gemini" },
+    { "id": "chatgpt", "provider": "chatgptpro", "name": "ChatGPT Translate", "requiresVip": true, "descriptionId": "sub_chatgpt" }
   ]
 }
 ]
