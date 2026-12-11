@@ -80,8 +80,8 @@
 "remoteChatGPTDefault":"ChatGPT Translate Direct",
 "remoteChatGPTBackup":"Gemini AI Translate Direct",
 "ocrEngines": [
-    {"id":"cloudOCR","name":"Cloud OCR","url":"https://ocrv2.aihubtranslator.com","requiresVip":false,"iconUrl":"ic_ocr_cloud_svg","descriptionId":"ocr_engine_detail_cloud"},
-    {"id":"aiOCR","name":"AI OCR","url":"https://aiocr.aihubtranslator.com","requiresVip":true,"iconUrl":"ic_ocr_ai","descriptionId":"ocr_engine_detail_ai"}
+    {"id":"cloudOCR","name":"Cloud Text Recognition","url":"https://ocrv2.aihubtranslator.com","requiresVip":false,"iconUrl":"ic_ocr_cloud_svg","descriptionId":"ocr_engine_detail_cloud"},
+    {"id":"aiOCR","name":"AI Text Recognition","url":"https://aiocr.aihubtranslator.com","requiresVip":true,"iconUrl":"ic_ocr_ai","descriptionId":"ocr_engine_detail_ai"}
   ],
   "translationEngines": [
     { "id": "default", "provider": "default", "name": "Smart Translate", "requiresVip": false, "descriptionId": "sub_google" },
