@@ -11,6 +11,8 @@
 "packageTarget":"com.tap_to_translate.snap_translate",
 "backup":0,
 "note":"The iPhone (iOS) version is now available on the App Store as 'EZ Screen Translator'",
+"isUseAILogic": false,
+"urlBackup":"https://backup.aihubtranslator.com/",
 "urlTranslate":"https://api.aihubtranslator.com/",
 "urlOCR":"https://ocrv2.aihubtranslator.com/",
 "urlTranslateAll":"https://api.aihubtranslator.com/",
@@ -35,7 +37,19 @@
 "remoteGeminiDefault":"Gemini AI Translate",
 "remoteGeminiBackup":"Gemini AI Translate Direct",
 "remoteChatGPTDefault":"ChatGPT Translate Direct",
-"remoteChatGPTBackup":"Gemini AI Translate Direct"
+"remoteChatGPTBackup":"Gemini AI Translate Direct",
+"ocrEngines": [
+    {"id":"cloudOCR","name":"Cloud Text Recognition","url":"https://ocrv2.aihubtranslator.com","requiresVip":false,"iconUrl":"ic_ocr_cloud_svg","descriptionId":"ocr_engine_detail_cloud"},
+    {"id":"aiOCR","name":"AI Text Recognition","url":"https://aiocr.aihubtranslator.com","requiresVip":true,"iconUrl":"ic_ocr_ai","descriptionId":"ocr_engine_detail_ai"}
+  ],
+  "translationEngines": [
+    { "id": "default", "provider": "default", "name": "Smart Translate", "requiresVip": false, "descriptionId": "sub_google" },
+    { "id": "deep", "provider": "deep", "name": "Deep Translate", "requiresVip": false, "descriptionId": "sub_deep" },
+    { "id": "lite", "provider": "lite", "name": "Lite Translate", "requiresVip": false, "descriptionId": "sub_engine_lite" },
+    { "id": "classic", "provider": "microsoft", "name": "Classic Translate", "requiresVip": false, "descriptionId": "sub_reliable" },
+    { "id": "gemini", "provider": "geminiai", "name": "Gemini Translate", "requiresVip": true, "descriptionId": "sub_gemini" },
+    { "id": "chatgpt", "provider": "chatgptpro", "name": "ChatGPT Translate", "shortName": "T", "requiresVip": true, "descriptionId": "sub_chatgpt" }
+  ]
 },
 {
 "pointsPerAd": 5,
