@@ -1,0 +1,57 @@
+[
+  {
+    "packageName": "com.recognize_text.translate.screen",
+
+    "versionCode": 195,
+    "requiredUpdate": true,
+    "showCancelButton": true,
+    "countShowDialog": 5,
+    "packageTarget": "com.recognize_text.translate.screen",
+
+    "note": "The iPhone (iOS) version is now available on the App Store as 'EZ Screen Translator'",
+
+    "urlTranslate": "https://api.aihubtranslator.com/",
+    "urlBackup": "https://backup.aihubtranslator.com/",
+    "isUseAILogic": false,
+    "firebaseAiRegion": "global",
+    "timeout": 11,
+    "resetAI": 80000,
+    "resetDeepTranslate": 60000,
+    "resetApiOCR": 60000,
+
+    "defaultItemPurchase": 1,
+    "percentNewPrice": 33,
+    "percentPurchaseOffer": 34,
+
+    "pointsPerAd": 5,
+    "countAds": 12,
+
+    "mangaBreakMinutes": 5,
+    "mangaSites": [
+      { "name": "MANGA Plus", "url": "https://mangaplus.shueisha.co.jp", "color": "#E60012", "languages": ["en", "es", "mul"] },
+      { "name": "WEBTOON", "url": "https://www.webtoons.com", "color": "#00D564", "languages": ["en", "mul"] },
+      { "name": "少年ジャンプ+", "url": "https://shonenjumpplus.com", "color": "#F5A300", "languages": ["ja"] },
+      { "name": "ComicWalker", "url": "https://comic-walker.com", "color": "#2C7FD6", "languages": ["ja"] },
+      { "name": "pixivコミック", "url": "https://comic.pixiv.net", "color": "#0096FA", "languages": ["ja"] },
+      { "name": "Naver Webtoon", "url": "https://comic.naver.com", "color": "#03C75A", "languages": ["ko"] },
+      { "name": "KakaoPage", "url": "https://page.kakao.com", "color": "#FFCD00", "languages": ["ko"] },
+      { "name": "哔哩哔哩漫画", "url": "https://manga.bilibili.com", "color": "#FB7299", "languages": ["zh"] },
+      { "name": "快看漫画", "url": "https://www.kuaikanmanhua.com", "color": "#FFD400", "languages": ["zh"] },
+      { "name": "Tapas", "url": "https://tapas.io", "color": "#FF5F5F", "languages": ["en"] }
+    ],
+
+    "ocrEngines": [
+      { "id": "cloudOCR", "name": "Cloud Text Recognition", "url": "https://ocrv2.aihubtranslator.com", "requiresVip": false, "iconUrl": "ic_ocr_cloud_svg", "descriptionId": "ocr_engine_detail_cloud" },
+      { "id": "aiOCR", "name": "AI Text Recognition", "url": "https://aiocr.aihubtranslator.com", "requiresVip": true, "iconUrl": "ic_ocr_ai", "descriptionId": "ocr_engine_detail_ai" }
+    ],
+
+    "translationEngines": [
+      { "id": "default", "provider": "default", "name": "Smart Translate", "requiresVip": false, "descriptionId": "sub_smart" },
+      { "id": "deep", "provider": "deep", "name": "Deep Translate", "requiresVip": false, "descriptionId": "sub_deep" },
+      { "id": "lite", "provider": "lite", "name": "Lite Translate", "requiresVip": false, "descriptionId": "sub_engine_lite" },
+      { "id": "classic", "provider": "classic", "name": "Classic Translate", "requiresVip": false, "descriptionId": "sub_classic" },
+      { "id": "gemini", "provider": "gemini", "name": "Gemini Translate", "requiresVip": true, "descriptionId": "sub_gemini" },
+      { "id": "chatgpt", "provider": "chatgpt", "name": "ChatGPT Translate", "shortName": "T", "requiresVip": true, "descriptionId": "sub_chatgpt" }
+    ]
+  }
+]
