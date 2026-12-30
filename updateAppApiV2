@@ -53,5 +53,43 @@
       { "id": "gemini", "provider": "gemini", "name": "Gemini Translate", "requiresVip": true, "descriptionId": "sub_gemini" },
       { "id": "chatgpt", "provider": "chatgpt", "name": "ChatGPT Translate", "shortName": "T", "requiresVip": true, "descriptionId": "sub_chatgpt" }
     ]
+  },
+  {
+    "packageName": "com.tap_to_translate.snap_translate",
+
+    "versionCode": 118,
+    "requiredUpdate": true,
+    "showCancelButton": true,
+    "countShowDialog": 5,
+    "packageTarget": "com.tap_to_translate.snap_translate",
+
+    "note": "The iPhone (iOS) version is now available on the App Store as 'EZ Screen Translator'",
+
+    "urlTranslate": "https://api.aihubtranslator.com/",
+    "urlBackup": "https://backup.aihubtranslator.com/",
+    "urlOCR": "https://ocrv2.aihubtranslator.com/",
+    "isUseAILogic": false,
+    "firebaseAiRegion": "global",
+    "timeout": 11,
+    "resetAI": 80000,
+    "resetDeepTranslate": 60000,
+    "resetApiOCR": 60000,
+
+    "isShowPlans": true,
+    "isShowRatingOverlay": true,
+
+    "ocrEngines": [
+      { "id": "cloudOCR", "name": "Cloud Text Recognition", "url": "https://ocrv2.aihubtranslator.com", "requiresVip": false, "iconUrl": "ic_ocr_cloud_svg", "descriptionId": "ocr_engine_detail_cloud" },
+      { "id": "aiOCR", "name": "AI Text Recognition", "url": "https://aiocr.aihubtranslator.com", "requiresVip": true, "iconUrl": "ic_ocr_ai", "descriptionId": "ocr_engine_detail_ai" }
+    ],
+
+    "translationEngines": [
+      { "id": "default", "provider": "default", "name": "Smart Translate", "requiresVip": false, "descriptionId": "sub_smart" },
+      { "id": "deep", "provider": "deep", "name": "Deep Translate", "requiresVip": false, "descriptionId": "sub_deep" },
+      { "id": "lite", "provider": "lite", "name": "Lite Translate", "requiresVip": false, "descriptionId": "sub_engine_lite" },
+      { "id": "classic", "provider": "classic", "name": "Classic Translate", "requiresVip": false, "descriptionId": "sub_classic" },
+      { "id": "gemini", "provider": "gemini", "name": "Gemini Translate", "requiresVip": true, "descriptionId": "sub_gemini" },
+      { "id": "chatgpt", "provider": "chatgpt", "name": "ChatGPT Translate", "shortName": "T", "requiresVip": true, "descriptionId": "sub_chatgpt" }
+    ]
   }
 ]
